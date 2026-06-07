@@ -1,0 +1,461 @@
+{
+  "history": [
+    {
+      "timestamp": "2026-04-22T07:50:46.195043+00:00",
+      "input": "search python tutorials",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "python tutorials"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T07:50:55.869696+00:00",
+      "input": "search that but for beginners",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "that but beginners"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:16:38.545780+00:00",
+      "input": "open chrome",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:16:44.665083+00:00",
+      "input": "open edge",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "edge"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:17:39.884544+00:00",
+      "input": "type hello world",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "hello world"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:17:51.838482+00:00",
+      "input": "hello world",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T08:17:56.142881+00:00",
+      "input": "type",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "hello world"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:19:37.978301+00:00",
+      "input": "type hello world",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "hello world"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:19:42.195235+00:00",
+      "input": "type that in uppercasehello world",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "HELLO WORLD"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:19:50.105544+00:00",
+      "input": "HELLO WORLD",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T08:20:23.698257+00:00",
+      "input": "open chrome and search python",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        },
+        {
+          "action": "search_google",
+          "value": "python"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:20:37.940866+00:00",
+      "input": "search python tutorials",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "python tutorials"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:20:47.920485+00:00",
+      "input": "open it",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T08:21:09.448353+00:00",
+      "input": "search python",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "python"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:42:40.709385+00:00",
+      "input": "open chrome",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:44:14.781619+00:00",
+      "input": "search python tutorials",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "python tutorials"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:44:29.831503+00:00",
+      "input": "search best laptops under 50000",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "best laptops under 50000"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:45:04.182396+00:00",
+      "input": "search how to earn money online",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "how to earn money online"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:45:05.975564+00:00",
+      "input": "google python projects",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "python projects"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:45:24.270017+00:00",
+      "input": "find best ai tools",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "best ai tools"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:45:57.050955+00:00",
+      "input": "search python tutorials search that for beginners",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "best ai tools"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:46:06.670971+00:00",
+      "input": "search python tutorials",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "python tutorials"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:46:18.836315+00:00",
+      "input": "search that for beginners",
+      "tasks": [
+        {
+          "action": "search_google",
+          "value": "python tutorials"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:46:45.534620+00:00",
+      "input": "open chrome",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:47:13.454596+00:00",
+      "input": "open it again",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T09:47:32.315353+00:00",
+      "input": "type hello world",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "hello world"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:47:36.130201+00:00",
+      "input": "type that in uppercasehello world",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "that in uppercasehello world"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:47:53.746556+00:00",
+      "input": "type hello world",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "hello world"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:47:55.416844+00:00",
+      "input": "type that in uppercasehello world",
+      "tasks": [
+        {
+          "action": "type",
+          "value": "that in uppercasehello world"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:48:23.983323+00:00",
+      "input": "that in uppercasehello world",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T09:48:58.295225+00:00",
+      "input": "do something crazy",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T09:49:08.737936+00:00",
+      "input": "abracadabra open universe",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T09:50:00.035201+00:00",
+      "input": "type",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T09:50:09.524908+00:00",
+      "input": "search",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T09:50:24.211203+00:00",
+      "input": "open",
+      "tasks": []
+    },
+    {
+      "timestamp": "2026-04-22T09:50:33.236998+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:50:48.938408+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:50:55.165763+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:50:57.634194+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:50:58.966051+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:50:59.887133+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:00.671563+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:01.319333+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:01.941290+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:03.501964+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:04.054424+00:00",
+      "input": "open chrome and search python and type helloopen chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:04.640790+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:13.137369+00:00",
+      "input": "open chrome and search python and type hello",
+      "tasks": [
+        {
+          "action": "open_app",
+          "value": "chrome"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-22T09:51:21.133661+00:00",
+      "input": "v",
+      "tasks": []
+    }
+  ],
+  "preferences": {},
+  "context": {
+    "last_tasks": [
+      {
+        "action": "open_app",
+        "value": "chrome"
+      }
+    ],
+    "last_action": "open_app",
+    "last_search_query": "python tutorials",
+    "last_open_app": "chrome",
+    "last_typed_text": "that in uppercasehello world"
+  }
+}
